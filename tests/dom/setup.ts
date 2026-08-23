@@ -24,6 +24,27 @@ import { cleanup } from "@testing-library/react";
 const hasDom = typeof window !== "undefined" && typeof document !== "undefined";
 
 if (hasDom) {
+if (typeof IntersectionObserver === "undefined") {
+  globalThis.IntersectionObserver = class {
+    constructor(..._args: unknown[]) {}
+    disconnect(): void {}
+    observe(_target: Element): void {}
+    takeRecords(): IntersectionObserverEntry[] {
+      return [];
+    }
+    unobserve(_target: Element): void {}
+  } as unknown as typeof IntersectionObserver;
+}
+
+if (typeof ResizeObserver === "undefined") {
+  globalThis.ResizeObserver = class {
+    constructor(..._args: unknown[]) {}
+    disconnect(): void {}
+    observe(_target: Element): void {}
+    unobserve(_target: Element): void {}
+  } as unknown as typeof ResizeObserver;
+}
+
 if (!Element.prototype.scrollIntoView) {
   Element.prototype.scrollIntoView = function scrollIntoView(): void {};
 }

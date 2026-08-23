@@ -1,0 +1,822 @@
+{
+  "schema_version": "stage_music_admissions_v3",
+  "status": "draft",
+  "last_checked": "2026-08-14",
+  "schools": [
+    {
+      "school_ref": "sookmyung",
+      "school_name": "Sookmyung Women's University",
+      "school_name_zh": "淑明女子大学",
+      "city": "Seoul",
+      "country": "South Korea",
+      "region": null,
+      "state_province": null,
+      "country_code": "KR",
+      "languages_of_instruction": [
+        "Korean"
+      ],
+      "school_type": "University Music School",
+      "official_website": "https://e.sookmyung.ac.kr/",
+      "logo": null,
+      "card_image": null,
+      "intro_zh": "淑明女子大学音乐学院四个本科外国人招生单位。",
+      "ranking_source": null,
+      "ranking_position": null,
+      "notes": "本包只收 Music College 的 Piano、Orchestral Instruments、Vocal Music、Composition；舞蹈、美术、英语轨及研究生排除。"
+    }
+  ],
+  "fields": [
+    {
+      "field_ref": "performance",
+      "field_name": "Performance",
+      "field_name_zh": "表演",
+      "field_category": "Music Performance",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "Sookmyung Music College 的钢琴、管弦乐与声乐按表演核心归类。"
+    },
+    {
+      "field_ref": "composition",
+      "field_name": "Composition",
+      "field_name_zh": "作曲",
+      "field_category": "Composition/Theory",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "Sookmyung Composition 按创作核心归类。"
+    }
+  ],
+  "degree_levels": [
+    {
+      "degree_level_ref": "bm",
+      "degree_level_name": "Bachelor of Music",
+      "degree_level_name_zh": "音乐学士",
+      "abbreviation": "BM",
+      "degree_category": "Undergraduate",
+      "display_order": null,
+      "description": null,
+      "_note": "当前外国人本科简章未在每个招生单位旁重述完整英文 award title；BM 仅用于项目的本科音乐学位层级，不外推研究生。"
+    }
+  ],
+  "program_offerings": [
+    {
+      "program_offering_ref": "sookmyung_piano_bm",
+      "school_ref": "sookmyung",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Piano",
+      "official_program_name": "Piano",
+      "program_name_zh": "钢琴",
+      "department": "College of Music / Piano",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.sookmyung.ac.kr/en/university-graduate/music01.do",
+      "application_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "audition_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "international_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "card_summary_zh": "钢琴：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": null,
+      "tuition_amount_max": null,
+      "tuition_period": null,
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Spring 外国人本科简章在 Music College 下明确列出该招生单位；官方学院页亦列出四个部门。\n官网简章未公布本包可核实的本科音乐学费数字，tuition 字段保持 null，不用底稿数字填充。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    },
+    {
+      "program_offering_ref": "sookmyung_orchestral_instruments_bm",
+      "school_ref": "sookmyung",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Orchestral Instruments",
+      "official_program_name": "Orchestral Instruments",
+      "program_name_zh": "管弦乐",
+      "department": "College of Music / Orchestral Instruments",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.sookmyung.ac.kr/en/university-graduate/music01.do",
+      "application_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "audition_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "international_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "card_summary_zh": "管弦乐：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": null,
+      "tuition_amount_max": null,
+      "tuition_period": null,
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Spring 外国人本科简章在 Music College 下明确列出该招生单位；官方学院页亦列出四个部门。\n官网简章未公布本包可核实的本科音乐学费数字，tuition 字段保持 null，不用底稿数字填充。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    },
+    {
+      "program_offering_ref": "sookmyung_vocal_music_bm",
+      "school_ref": "sookmyung",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Vocal Music",
+      "official_program_name": "Vocal Music",
+      "program_name_zh": "声乐",
+      "department": "College of Music / Vocal Music",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.sookmyung.ac.kr/en/university-graduate/music01.do",
+      "application_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "audition_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "international_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "card_summary_zh": "声乐：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": null,
+      "tuition_amount_max": null,
+      "tuition_period": null,
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Spring 外国人本科简章在 Music College 下明确列出该招生单位；官方学院页亦列出四个部门。\n官网简章未公布本包可核实的本科音乐学费数字，tuition 字段保持 null，不用底稿数字填充。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    },
+    {
+      "program_offering_ref": "sookmyung_composition_bm",
+      "school_ref": "sookmyung",
+      "field_ref": "composition",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Composition",
+      "official_program_name": "Composition",
+      "program_name_zh": "作曲",
+      "department": "College of Music / Composition",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.sookmyung.ac.kr/en/university-graduate/music01.do",
+      "application_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "audition_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "international_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "card_summary_zh": "作曲：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": null,
+      "tuition_amount_max": null,
+      "tuition_period": null,
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Spring 外国人本科简章在 Music College 下明确列出该招生单位；官方学院页亦列出四个部门。\n官网简章未公布本包可核实的本科音乐学费数字，tuition 字段保持 null，不用底稿数字填充。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    }
+  ],
+  "application_requirements": [
+    {
+      "program_offering_ref": "sookmyung_piano_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "application_deadline": "2025-10-24",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2025-10-13 10:00–2025-10-24 17:00 KST"
+          },
+          {
+            "label": "Round 1 documents",
+            "date": "2025-10-29"
+          },
+          {
+            "label": "Round 1 interview/practical",
+            "date": "2025-11-14"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2025-11-10 10:00–2025-11-21 17:00 KST"
+          },
+          {
+            "label": "Round 2 interview/practical",
+            "date": "2025-12-19"
+          },
+          {
+            "label": "Round 3 online application",
+            "date_text": "2025-12-17 10:00–2025-12-24 17:00 KST"
+          },
+          {
+            "label": "Round 3 interview/practical",
+            "date": "2026-01-08"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Spring 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表及学历查询同意书",
+        "高中毕业证明与完整高中成绩单",
+        "申请人及父母外国国籍证明、亲属关系证明",
+        "韩文或英文以外材料的翻译公证",
+        "音乐学院艺术作品/实技材料（按方向要求）",
+        "该招生单位：奏鸣曲快速乐章一首 + Chopin Etude 一首（慢曲除外）。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院属于韩语轨；通常须 TOPIK/TOPIK IBT 3+ 或学校认可的同等韩语课程/替代考试。官网允许没有语言成绩的艺体申请人以条件录取路径处理，但须先满足入学后的语言条件；英语轨成绩门槛只适用于英语轨专业。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "父母均为外国人的女性外国人可申请该本科外国人通道；官网不接受具有韩国国籍的双重国籍者。",
+      "conditional_notes": "音乐学院为韩语轨；主字段记录 TOPIK 3+ 及官网同等替代路径。无语言成绩的艺体申请人存在条件录取路径，具体满足条件后再入学/复学；毕业语言要求另记为艺体类 TOPIK 3+，不与入学门槛混写。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean_track": [
+            "TOPIK/TOPIK IBT 3+",
+            "Sookmyung Global Language Institute Level 3+",
+            "other university language institute Level 3+",
+            "King Sejong Intermediate 1",
+            "Social Integration Program Level 3 / pre-assessment 61+"
+          ],
+          "conditional_art_applicant": "无语言成绩的艺体申请人可按官网条件录取路径申请，之后须达到该学科语言条件"
+        },
+        "graduation": "韩语轨本科毕业前通常需 TOPIK 4+；艺体类为 TOPIK 3+"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：sookmyung外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "sookmyung_orchestral_instruments_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "application_deadline": "2025-10-24",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2025-10-13 10:00–2025-10-24 17:00 KST"
+          },
+          {
+            "label": "Round 1 documents",
+            "date": "2025-10-29"
+          },
+          {
+            "label": "Round 1 interview/practical",
+            "date": "2025-11-14"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2025-11-10 10:00–2025-11-21 17:00 KST"
+          },
+          {
+            "label": "Round 2 interview/practical",
+            "date": "2025-12-19"
+          },
+          {
+            "label": "Round 3 online application",
+            "date_text": "2025-12-17 10:00–2025-12-24 17:00 KST"
+          },
+          {
+            "label": "Round 3 interview/practical",
+            "date": "2026-01-08"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Spring 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表及学历查询同意书",
+        "高中毕业证明与完整高中成绩单",
+        "申请人及父母外国国籍证明、亲属关系证明",
+        "韩文或英文以外材料的翻译公证",
+        "音乐学院艺术作品/实技材料（按方向要求）",
+        "该招生单位：自由曲一首，约 15 分钟。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院属于韩语轨；通常须 TOPIK/TOPIK IBT 3+ 或学校认可的同等韩语课程/替代考试。官网允许没有语言成绩的艺体申请人以条件录取路径处理，但须先满足入学后的语言条件；英语轨成绩门槛只适用于英语轨专业。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "父母均为外国人的女性外国人可申请该本科外国人通道；官网不接受具有韩国国籍的双重国籍者。",
+      "conditional_notes": "音乐学院为韩语轨；主字段记录 TOPIK 3+ 及官网同等替代路径。无语言成绩的艺体申请人存在条件录取路径，具体满足条件后再入学/复学；毕业语言要求另记为艺体类 TOPIK 3+，不与入学门槛混写。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean_track": [
+            "TOPIK/TOPIK IBT 3+",
+            "Sookmyung Global Language Institute Level 3+",
+            "other university language institute Level 3+",
+            "King Sejong Intermediate 1",
+            "Social Integration Program Level 3 / pre-assessment 61+"
+          ],
+          "conditional_art_applicant": "无语言成绩的艺体申请人可按官网条件录取路径申请，之后须达到该学科语言条件"
+        },
+        "graduation": "韩语轨本科毕业前通常需 TOPIK 4+；艺体类为 TOPIK 3+"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：sookmyung外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "sookmyung_vocal_music_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "application_deadline": "2025-10-24",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2025-10-13 10:00–2025-10-24 17:00 KST"
+          },
+          {
+            "label": "Round 1 documents",
+            "date": "2025-10-29"
+          },
+          {
+            "label": "Round 1 interview/practical",
+            "date": "2025-11-14"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2025-11-10 10:00–2025-11-21 17:00 KST"
+          },
+          {
+            "label": "Round 2 interview/practical",
+            "date": "2025-12-19"
+          },
+          {
+            "label": "Round 3 online application",
+            "date_text": "2025-12-17 10:00–2025-12-24 17:00 KST"
+          },
+          {
+            "label": "Round 3 interview/practical",
+            "date": "2026-01-08"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Spring 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表及学历查询同意书",
+        "高中毕业证明与完整高中成绩单",
+        "申请人及父母外国国籍证明、亲属关系证明",
+        "韩文或英文以外材料的翻译公证",
+        "音乐学院艺术作品/实技材料（按方向要求）",
+        "该招生单位：德语艺术歌曲一首 + 意大利语艺术歌曲一首，均须用原文背唱。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院属于韩语轨；通常须 TOPIK/TOPIK IBT 3+ 或学校认可的同等韩语课程/替代考试。官网允许没有语言成绩的艺体申请人以条件录取路径处理，但须先满足入学后的语言条件；英语轨成绩门槛只适用于英语轨专业。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "父母均为外国人的女性外国人可申请该本科外国人通道；官网不接受具有韩国国籍的双重国籍者。",
+      "conditional_notes": "音乐学院为韩语轨；主字段记录 TOPIK 3+ 及官网同等替代路径。无语言成绩的艺体申请人存在条件录取路径，具体满足条件后再入学/复学；毕业语言要求另记为艺体类 TOPIK 3+，不与入学门槛混写。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean_track": [
+            "TOPIK/TOPIK IBT 3+",
+            "Sookmyung Global Language Institute Level 3+",
+            "other university language institute Level 3+",
+            "King Sejong Intermediate 1",
+            "Social Integration Program Level 3 / pre-assessment 61+"
+          ],
+          "conditional_art_applicant": "无语言成绩的艺体申请人可按官网条件录取路径申请，之后须达到该学科语言条件"
+        },
+        "graduation": "韩语轨本科毕业前通常需 TOPIK 4+；艺体类为 TOPIK 3+"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：sookmyung外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "sookmyung_composition_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "application_deadline": "2025-10-24",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2025-10-13 10:00–2025-10-24 17:00 KST"
+          },
+          {
+            "label": "Round 1 documents",
+            "date": "2025-10-29"
+          },
+          {
+            "label": "Round 1 interview/practical",
+            "date": "2025-11-14"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2025-11-10 10:00–2025-11-21 17:00 KST"
+          },
+          {
+            "label": "Round 2 interview/practical",
+            "date": "2025-12-19"
+          },
+          {
+            "label": "Round 3 online application",
+            "date_text": "2025-12-17 10:00–2025-12-24 17:00 KST"
+          },
+          {
+            "label": "Round 3 interview/practical",
+            "date": "2026-01-08"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Spring 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表及学历查询同意书",
+        "高中毕业证明与完整高中成绩单",
+        "申请人及父母外国国籍证明、亲属关系证明",
+        "韩文或英文以外材料的翻译公证",
+        "音乐学院艺术作品/实技材料（按方向要求）",
+        "该招生单位：写作三部曲式钢琴曲；海外替代方案为两首原创作品乐谱 + 在线面试（可含钢琴或器乐演奏）。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院属于韩语轨；通常须 TOPIK/TOPIK IBT 3+ 或学校认可的同等韩语课程/替代考试。官网允许没有语言成绩的艺体申请人以条件录取路径处理，但须先满足入学后的语言条件；英语轨成绩门槛只适用于英语轨专业。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "父母均为外国人的女性外国人可申请该本科外国人通道；官网不接受具有韩国国籍的双重国籍者。",
+      "conditional_notes": "音乐学院为韩语轨；主字段记录 TOPIK 3+ 及官网同等替代路径。无语言成绩的艺体申请人存在条件录取路径，具体满足条件后再入学/复学；毕业语言要求另记为艺体类 TOPIK 3+，不与入学门槛混写。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean_track": [
+            "TOPIK/TOPIK IBT 3+",
+            "Sookmyung Global Language Institute Level 3+",
+            "other university language institute Level 3+",
+            "King Sejong Intermediate 1",
+            "Social Integration Program Level 3 / pre-assessment 61+"
+          ],
+          "conditional_art_applicant": "无语言成绩的艺体申请人可按官网条件录取路径申请，之后须达到该学科语言条件"
+        },
+        "graduation": "韩语轨本科毕业前通常需 TOPIK 4+；艺体类为 TOPIK 3+"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：sookmyung外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    }
+  ],
+  "audition_requirements": [
+    {
+      "program_offering_ref": "sookmyung_piano_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "Yes",
+      "audition_format": "Live or Recorded",
+      "repertoire_summary": "奏鸣曲快速乐章一首 + Chopin Etude 一首（慢曲除外）。",
+      "repertoire_structured": {
+        "Piano": [
+          "One fast movement from a Sonata, piano solo",
+          "One F. Chopin Etude, excluding a slow piece"
+        ]
+      },
+      "video_requirements": "韩国境外申请人可提交实技内容 USB，并参加视频面试；韩国境内按现场面试/实技安排。",
+      "file_format_requirements": "USB video; overseas alternative",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": "海外申请人可采用视频面试；Composition 明确写有 online interview。",
+      "special_notes": "官网把音乐学院四个部门列为面试审查/实技测试对象；海外申请人的 USB+视频面试是替代路径，不将其误并为第二个 offering。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Interview/practical test; overseas alternative USB recording plus video interview"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "sookmyung_orchestral_instruments_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "Yes",
+      "audition_format": "Live or Recorded",
+      "repertoire_summary": "自由曲一首，约 15 分钟。",
+      "repertoire_structured": {
+        "Orchestral_Instruments": [
+          "One piece of applicant's choice",
+          "Approximately 15 minutes"
+        ]
+      },
+      "video_requirements": "韩国境外申请人可提交实技内容 USB，并参加视频面试；韩国境内按现场面试/实技安排。",
+      "file_format_requirements": "USB video or materials per official overseas alternative",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": "海外申请人可采用视频面试；Composition 明确写有 online interview。",
+      "special_notes": "官网把音乐学院四个部门列为面试审查/实技测试对象；海外申请人的 USB+视频面试是替代路径，不将其误并为第二个 offering。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Interview/practical test; overseas alternative USB recording plus video interview"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "sookmyung_vocal_music_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "Yes",
+      "audition_format": "Live or Recorded",
+      "repertoire_summary": "德语艺术歌曲一首 + 意大利语艺术歌曲一首，均须用原文背唱。",
+      "repertoire_structured": {
+        "Vocal_Music": [
+          "One German art song of choice, memorized in original language",
+          "One Italian art song of choice, memorized in original language"
+        ]
+      },
+      "video_requirements": "韩国境外申请人可提交实技内容 USB，并参加视频面试；韩国境内按现场面试/实技安排。",
+      "file_format_requirements": "USB video or materials per official overseas alternative",
+      "accompaniment_requirements": "官方曲目为艺术歌曲；海外视频替代按该方向曲目提交。",
+      "interview_or_callback_requirements": "海外申请人可采用视频面试；Composition 明确写有 online interview。",
+      "special_notes": "官网把音乐学院四个部门列为面试审查/实技测试对象；海外申请人的 USB+视频面试是替代路径，不将其误并为第二个 offering。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Interview/practical test; overseas alternative USB recording plus video interview"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "sookmyung_composition_bm",
+      "admission_cycle": "2026 Spring",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "Yes",
+      "audition_format": "Live or Recorded",
+      "repertoire_summary": "写作三部曲式钢琴曲；海外替代方案为两首原创作品乐谱 + 在线面试（可含钢琴或器乐演奏）。",
+      "repertoire_structured": {
+        "Composition": [
+          "Write a piano piece in three-part form",
+          "Overseas alternative: submit scores of two composed works (one piano work and one free-choice work)",
+          "Online interview may include piano or instrumental performance"
+        ]
+      },
+      "video_requirements": "韩国境外申请人可提交实技内容 USB，并参加视频面试；韩国境内按现场面试/实技安排。",
+      "file_format_requirements": "USB video or materials per official overseas alternative",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": "海外申请人可采用视频面试；Composition 明确写有 online interview。",
+      "special_notes": "官网把音乐学院四个部门列为面试审查/实技测试对象；海外申请人的 USB+视频面试是替代路径，不将其误并为第二个 offering。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Interview/practical test; overseas alternative online interview"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    }
+  ],
+  "source_records": [
+    {
+      "school_ref": "sookmyung",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "source_title": "Sookmyung 2026 Spring foreign undergraduate admission guide",
+      "source_type": "Application Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Music College lists Piano, Orchestral Instruments, Vocal Music and Composition for freshman admission; these units are interview/practical-test units.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "sookmyung",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://admission.sookmyung.ac.kr/enter/html/abroad/guide.asp",
+      "source_title": "Sookmyung foreign undergraduate admissions index",
+      "source_type": "International Students Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Official foreign admission guide index for international undergraduate applicants.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "sookmyung",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "source_title": "Sookmyung Korean language requirements",
+      "source_type": "English Language Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Most Korean-track departments require TOPIK 3+ or equivalent; arts applicants without language results have a conditional-admission route; graduation requirement is separately stated.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "sookmyung",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "source_title": "Sookmyung Music College practical requirements",
+      "source_type": "Audition Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Piano, Orchestral Instruments, Vocal Music and Composition have separate practical requirements; overseas alternatives use USB/video interview as stated in the guide.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "sookmyung",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://e.sookmyung.ac.kr/cms/etcResourceDown.do?site=$cms$Q&key=$cms$EwBmDYH0GUAcCcCWA7A5pAhgEwLaIM76ID2ykAqslGkbyrzYCuGALtZANIBKAdLFgDMgA",
+      "source_title": "Sookmyung 2026 Spring schedule and fee",
+      "source_type": "Deadline/Fee Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "The guide lists three rounds between October and December 2025, and the application fee is KRW 150,000 or USD 150.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "sookmyung",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://www.sookmyung.ac.kr/en/university-graduate/music01.do",
+      "source_title": "Sookmyung College of Music",
+      "source_type": "Official Program Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "The English college page lists Piano, Orchestral Instruments, Vocal Music and Composition departments.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    }
+  ],
+  "publishing": {
+    "programs": [
+      {
+        "program_offering_ref": "sookmyung_piano_bm",
+        "slug": "sookmyung_piano",
+        "answer_sentence_zh": "钢琴：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Sookmyung Women's University 钢琴",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "sookmyung_orchestral_instruments_bm",
+        "slug": "sookmyung_orchestral_instruments",
+        "answer_sentence_zh": "管弦乐：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Sookmyung Women's University 管弦乐",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "sookmyung_vocal_music_bm",
+        "slug": "sookmyung_vocal_music",
+        "answer_sentence_zh": "声乐：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Sookmyung Women's University 声乐",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "sookmyung_composition_bm",
+        "slug": "sookmyung_composition",
+        "answer_sentence_zh": "作曲：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "composition"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Sookmyung Women's University 作曲",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      }
+    ]
+  },
+  "data_quality": {
+    "overall_confidence": "High",
+    "missing_critical_fields": [
+      "2026-08-14 未检出下一轮 2027 Spring 新生外国人简章；当前申请记录沿用最近完整官方周期并标记 is_current=false。"
+    ],
+    "needs_human_review": true,
+    "review_notes": [
+      "四个音乐招生单位均有独立官方招生名目，按官网学位/招生单位粒度各立一条。",
+      "四个方向均为实技/面试对象；海外 USB+视频面试是替代路径，audition_format 记为 Live or Recorded。",
+      "主语言口径为韩语轨 TOPIK 3+ 及同等路径；无语言成绩的艺体条件录取与毕业 TOPIK 3+ 分开记录。",
+      "官方 2026 Spring 简章未给本科音乐学费数字，所有 tuition 字段留 null；不得用底稿数字补齐。",
+      "底稿更新提示：用 2026 Spring 官方三轮日期、KRW 150,000 申请费、四方向逐项实技要求及语言条件替换底稿旧信息；2027 Spring 尚未检出。"
+    ]
+  },
+  "workflow_status": {
+    "extraction_status": "complete",
+    "review_status": "unreviewed",
+    "ready_for_directus_import": false
+  }
+}

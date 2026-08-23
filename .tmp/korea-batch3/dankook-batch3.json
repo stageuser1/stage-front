@@ -1,0 +1,1517 @@
+{
+  "schema_version": "stage_music_admissions_v3",
+  "status": "draft",
+  "last_checked": "2026-08-14",
+  "schools": [
+    {
+      "school_ref": "dankook",
+      "school_name": "Dankook University",
+      "school_name_zh": "檀国大学",
+      "city": "Yongin / Cheonan",
+      "country": "South Korea",
+      "region": null,
+      "state_province": "Gyeonggi-do / Chungcheongnam-do",
+      "country_code": "KR",
+      "languages_of_instruction": [
+        "Korean"
+      ],
+      "school_type": "University Music School",
+      "official_website": "https://www.dankook.ac.kr/",
+      "logo": null,
+      "card_image": null,
+      "intro_zh": "檀国大学 College of Music & Arts 与 New Music 的外国人本科音乐招生单位。",
+      "ranking_source": null,
+      "ranking_position": null,
+      "notes": "本包只收外国人本科 freshman 音乐招生单位；戏剧、舞蹈、电影等排除。New Music 的三个单位沿用已批准的新词表值，不复用 Berklee 专属值。"
+    }
+  ],
+  "fields": [
+    {
+      "field_ref": "performance",
+      "field_name": "Performance",
+      "field_name_zh": "表演",
+      "field_category": "Music Performance",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "纯音乐系的钢琴、声乐、器乐及韩国传统音乐招生单位按表演核心归类。"
+    },
+    {
+      "field_ref": "composition",
+      "field_name": "Composition",
+      "field_name_zh": "作曲",
+      "field_category": "Composition/Theory",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "Music Composition 按创作核心归类。"
+    },
+    {
+      "field_ref": "music_technology",
+      "field_name": "Music Technology",
+      "field_name_zh": "音乐科技",
+      "field_category": "Music Production/Technology",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "一般性 Music Technology 不复用 Berklee 专属 production/engineering 值。"
+    },
+    {
+      "field_ref": "jazz_performance",
+      "field_name": "Jazz Performance",
+      "field_name_zh": "爵士表演",
+      "field_category": "Jazz Studies",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "爵士表演与 jazz_composition 使用不同 field_ref，但共享 Jazz Studies 分类。"
+    },
+    {
+      "field_ref": "songwriting",
+      "field_name": "Songwriting",
+      "field_name_zh": "歌曲创作",
+      "field_category": "Songwriting",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "Singer Songwriting 按创作歌曲核心归类。"
+    }
+  ],
+  "degree_levels": [
+    {
+      "degree_level_ref": "bm",
+      "degree_level_name": "Bachelor of Music",
+      "degree_level_name_zh": "音乐学士",
+      "abbreviation": "BM",
+      "degree_category": "Undergraduate",
+      "display_order": null,
+      "description": null,
+      "_note": "当前外国人本科简章未在每个招生单位旁重述完整英文 award title；BM 仅用于项目的本科音乐学位层级，不外推研究生。"
+    }
+  ],
+  "program_offerings": [
+    {
+      "program_offering_ref": "dankook_piano_bm",
+      "school_ref": "dankook",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Piano",
+      "official_program_name": "Piano",
+      "program_name_zh": "钢琴",
+      "department": "College of Music & Arts / Music / Piano",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "钢琴：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    },
+    {
+      "program_offering_ref": "dankook_vocal_music_bm",
+      "school_ref": "dankook",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Vocal Music",
+      "official_program_name": "Vocal Music",
+      "program_name_zh": "声乐",
+      "department": "College of Music & Arts / Music / Vocal Music",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "声乐：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    },
+    {
+      "program_offering_ref": "dankook_music_composition_bm",
+      "school_ref": "dankook",
+      "field_ref": "composition",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Music Composition",
+      "official_program_name": "Music Composition",
+      "program_name_zh": "音乐作曲",
+      "department": "College of Music & Arts / Music / Music Composition",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "音乐作曲：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    },
+    {
+      "program_offering_ref": "dankook_instrumental_music_bm",
+      "school_ref": "dankook",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Instrumental Music",
+      "official_program_name": "Instrumental Music",
+      "program_name_zh": "器乐",
+      "department": "College of Music & Arts / Instrumental Music",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "器乐：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    },
+    {
+      "program_offering_ref": "dankook_korean_traditional_music_bm",
+      "school_ref": "dankook",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Korean Traditional Music",
+      "official_program_name": "Korean Traditional Music",
+      "program_name_zh": "韩国传统音乐",
+      "department": "College of Music & Arts / Korean Traditional Music",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "韩国传统音乐：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    },
+    {
+      "program_offering_ref": "dankook_music_technology_bm",
+      "school_ref": "dankook",
+      "field_ref": "music_technology",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Music Technology",
+      "official_program_name": "Music Technology",
+      "program_name_zh": "音乐科技",
+      "department": "College of Music & Arts / New Music / Music Technology",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "音乐科技：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    },
+    {
+      "program_offering_ref": "dankook_jazz_performance_bm",
+      "school_ref": "dankook",
+      "field_ref": "jazz_performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Jazz Performance",
+      "official_program_name": "Jazz Performance",
+      "program_name_zh": "爵士表演",
+      "department": "College of Music & Arts / New Music / Jazz Performance",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "爵士表演：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    },
+    {
+      "program_offering_ref": "dankook_singer_songwriting_bm",
+      "school_ref": "dankook",
+      "field_ref": "songwriting",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Singer Songwriting",
+      "official_program_name": "Singer Songwriting",
+      "program_name_zh": "歌手创作",
+      "department": "College of Music & Arts / New Music / Singer Songwriting",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://cms.dankook.ac.kr/web/piano/%EC%9D%8C%EC%95%85%ED%95%99%EB%B6%80",
+      "application_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "audition_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "international_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "card_summary_zh": "歌手创作：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 5968000,
+      "tuition_amount_max": 5968000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": "入学后可选：韩语轨新生先进入 School of Global Core Education，完成第一年后自第二年进入申请时选定的音乐专业；申请时须选择计划进入的专业/部门。",
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 外国人本科简章列出该音乐招生单位；本包只收 freshman，不收 transfer。\n韩语轨音乐申请人先进入 School of Global Core Education，音乐专业从第二年开始；该结构记入 major_declaration_requirements，不新建学位结构。\n学费 KRW 5,968,000/学期；官网另列一次性 registration fee KRW 180,000。2027 学年可能调整。"
+    }
+  ],
+  "application_requirements": [
+    {
+      "program_offering_ref": "dankook_piano_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 快速乐章视频，须背谱演奏。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "dankook_vocal_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 意大利语或德语歌曲视频，须背谱。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "dankook_music_composition_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 音频 + 完整乐谱 PDF；一首申请人原创钢琴作品，不收 Applied Music 当代风格。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "dankook_instrumental_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 快速乐章视频，须背谱；官网按 Instrumental Music 统列，器乐方向保留在 track。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "dankook_korean_traditional_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 韩国传统或申请人本国传统乐器/声乐任选一项，约 3 分钟。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "dankook_music_technology_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 任选乐器演奏一首的器乐视频。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "dankook_jazz_performance_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 一首无伴奏独奏。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "dankook_singer_songwriting_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-17",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Round 1 online application",
+            "date_text": "2026-04-03 10:00–2026-04-17 17:00 KST"
+          },
+          {
+            "label": "Round 1 document deadline",
+            "date": "2026-04-23"
+          },
+          {
+            "label": "Round 1 online Korean exam",
+            "date": "2026-05-02",
+            "qualifier": "for non-TOPIK holders"
+          },
+          {
+            "label": "Round 2 online application",
+            "date_text": "2026-06-01 10:00–2026-06-16 17:00 KST"
+          },
+          {
+            "label": "Round 2 document deadline",
+            "date": "2026-06-19"
+          },
+          {
+            "label": "Round 2 online Korean exam",
+            "date": "2026-06-27",
+            "qualifier": "for non-TOPIK holders"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；主 deadline 取 2026 Fall 第一轮，第二轮保留在 timeline_structured。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 160000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "打印并签署的在线申请表",
+        "高中毕业/预毕业证明与高中成绩单",
+        "申请人及父母国籍材料、亲属关系证明",
+        "按官网要求办理的翻译、公证、Apostille或韩国使领馆认证材料",
+        "音乐方向视频/音频/乐谱或作品集材料（按方向要求）",
+        "该招生单位的 自弹自唱视频。"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOPIK",
+        "TOPIK IBT"
+      ],
+      "toefl_minimum": null,
+      "ielts_minimum": null,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐方向属于 Korean Track/School of Global Core Education 路径；TOPIK 3+、DKU Level 3+、认证语言中心或 King Sejong Intermediate 1 等均可，亦可参加 DKU Online Korean Language Examination。英语成绩门槛只列给 English Track，不适用于音乐方向。",
+      "english_requirement_status": "Conditional",
+      "international_applicant_notes": "申请人及父母均须为非韩国国籍；申请人须完成相当于韩国 1–12 年级的正规中小学教育。",
+      "conditional_notes": "DKU 将音乐招生单位的艺术材料称为 Artwork Screening；提交视频/作品后再进行文件与实技审查。申请人可用 TOPIK 3+ 等资格，或参加 DKU Online Korean Language Examination；英语轨 TOEFL/IELTS 门槛不适用于音乐方向。",
+      "conditional_notes_structured": {
+        "entry": {
+          "korean": [
+            "TOPIK/TOPIK IBT 3+",
+            "DKU Global Education Center Level 3+",
+            "DKU-certified overseas Korean center >6 months",
+            "King Sejong Intermediate 1+",
+            "DKU Online Korean Language Examination"
+          ],
+          "online_exam": "Oral test; passing score 60/100"
+        },
+        "english": {
+          "music_specific_requirement": null,
+          "english_track_minimum": "TOEFL iBT 71 or IELTS 5.5 only for named English Track departments"
+        },
+        "graduation": "Not stated separately in the foreign guide"
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：dankook外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    }
+  ],
+  "audition_requirements": [
+    {
+      "program_offering_ref": "dankook_piano_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "快速乐章视频，须背谱演奏。",
+      "repertoire_structured": {
+        "Piano": [
+          "Video recording of a fast-tempo piece",
+          "Performed from memory"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "视频文件存储于 USB；实体作品集最多 5 件 A4",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; video clip or portfolio on USB"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "dankook_vocal_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "意大利语或德语歌曲视频，须背谱。",
+      "repertoire_structured": {
+        "Vocal_Music": [
+          "Italian or German song",
+          "Memorization required"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "视频文件存储于 USB；实体作品集最多 5 件 A4",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; video clip or portfolio on USB"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "dankook_music_composition_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "音频 + 完整乐谱 PDF；一首申请人原创钢琴作品，不收 Applied Music 当代风格。",
+      "repertoire_structured": {
+        "Music_Composition": [
+          "Audio recording",
+          "Full score in PDF",
+          "One original piano work composed entirely by applicant",
+          "Applied Music contemporary genre excluded"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "音频 + PDF 完整乐谱；其他方向按视频/USB要求",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; audio and score"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "dankook_instrumental_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "快速乐章视频，须背谱；官网按 Instrumental Music 统列，器乐方向保留在 track。",
+      "repertoire_structured": {
+        "Instrumental_Music": [
+          "Video recording of a fast-tempo piece",
+          "Performed from memory",
+          "Official admission table lists string, woodwind, brass and percussion directions"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "视频文件存储于 USB；实体作品集最多 5 件 A4",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; video clip or portfolio on USB"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "dankook_korean_traditional_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "韩国传统或申请人本国传统乐器/声乐任选一项，约 3 分钟。",
+      "repertoire_structured": {
+        "Korean_Traditional_Music": [
+          "One performance on a Korean traditional instrument/vocal or home-country traditional instrument/vocal",
+          "Approximately 3 minutes",
+          "Memory performance highly recommended"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "视频文件存储于 USB；实体作品集最多 5 件 A4",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; video clip or portfolio on USB"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "dankook_music_technology_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "任选乐器演奏一首的器乐视频。",
+      "repertoire_structured": {
+        "Music_Technology": [
+          "Instrumental performance video",
+          "One piece of applicant's choice",
+          "Any instrument"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "视频文件存储于 USB；实体作品集最多 5 件 A4",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; video clip or portfolio on USB"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "dankook_jazz_performance_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "一首无伴奏独奏。",
+      "repertoire_structured": {
+        "Jazz_Performance": [
+          "Solo performance",
+          "One unaccompanied selection"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "视频文件存储于 USB；实体作品集最多 5 件 A4",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; video clip or portfolio on USB"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "dankook_singer_songwriting_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "自弹自唱视频。",
+      "repertoire_structured": {
+        "Singer_Songwriting": [
+          "Self-accompanied performance video"
+        ]
+      },
+      "video_requirements": "视频须以申请人面部近景开始，紧接护照个人信息页；须在材料提交截止日前一个月内录制；存储于 USB。",
+      "file_format_requirements": "视频文件存储于 USB；实体作品集最多 5 件 A4",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "官网称为 Artwork Screening/Practical Screening，而非现场 audition；因此 audition_required=No，prescreening_required=Yes。",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Artwork Screening; video clip or portfolio on USB"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    }
+  ],
+  "source_records": [
+    {
+      "school_ref": "dankook",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "source_title": "Dankook 2026 Fall foreign undergraduate admission units",
+      "source_type": "Application Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Freshman Korean-track applicants enter School of Global Core Education and select the music major for year 2; the guide lists Music, Instrumental Music, Korean Traditional Music and New Music units.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "dankook",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "source_title": "Dankook Korean language and eligibility requirements",
+      "source_type": "English Language Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Non-Korean applicant and both parents non-Korean; Korean Track accepts TOPIK/TOPIK IBT 3+, DKU Level 3+, certified language-centre study, King Sejong Intermediate 1+ or the online Korean exam.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "dankook",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "source_title": "Dankook practical screening framework",
+      "source_type": "Audition Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Arts applicants submit artwork/video/portfolio; video must start with a face close-up followed by the passport biodata page and be recorded within one month of the document deadline.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "dankook",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "source_title": "Dankook music and New Music practical materials",
+      "source_type": "Audition Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "The guide lists direction-specific requirements for Piano, Instrumental Music, Vocal Music, Music Composition, Korean Traditional Music, Jazz Performance, Music Technology and Singer Songwriting.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "dankook",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "source_title": "Dankook 2026 Fall schedule and fees",
+      "source_type": "Deadline/Fee Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Round 1 application closes 2026-04-17; Arts application fee totals KRW 160,000 (60,000 first stage + 100,000 second stage).",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "dankook",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://cms.dankook.ac.kr/documents/d/primus/2026-fall-intake_undergraduate-admission-guide",
+      "source_title": "Dankook tuition table",
+      "source_type": "Deadline/Fee Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "School of Global Core Education Art (Music & Arts) and Arts Music & Arts tuition is KRW 5,968,000 per semester; registration fee is KRW 180,000 one time.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    }
+  ],
+  "publishing": {
+    "programs": [
+      {
+        "program_offering_ref": "dankook_piano_bm",
+        "slug": "dankook_piano",
+        "answer_sentence_zh": "钢琴：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 钢琴",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "dankook_vocal_music_bm",
+        "slug": "dankook_vocal_music",
+        "answer_sentence_zh": "声乐：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 声乐",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "dankook_music_composition_bm",
+        "slug": "dankook_music_composition",
+        "answer_sentence_zh": "音乐作曲：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "composition"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 音乐作曲",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "dankook_instrumental_music_bm",
+        "slug": "dankook_instrumental_music",
+        "answer_sentence_zh": "器乐：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 器乐",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "dankook_korean_traditional_music_bm",
+        "slug": "dankook_korean_traditional_music",
+        "answer_sentence_zh": "韩国传统音乐：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 韩国传统音乐",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "dankook_music_technology_bm",
+        "slug": "dankook_music_technology",
+        "answer_sentence_zh": "音乐科技：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "music_technology"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 音乐科技",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "dankook_jazz_performance_bm",
+        "slug": "dankook_jazz_performance",
+        "answer_sentence_zh": "爵士表演：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "jazz_performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 爵士表演",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "dankook_singer_songwriting_bm",
+        "slug": "dankook_singer_songwriting",
+        "answer_sentence_zh": "歌手创作：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "songwriting"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Dankook University 歌手创作",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      }
+    ]
+  },
+  "data_quality": {
+    "overall_confidence": "High",
+    "missing_critical_fields": [
+      "2026-08-14 未检出下一轮 2027 Spring 新生外国人简章；当前申请记录沿用最近完整官方周期并标记 is_current=false。"
+    ],
+    "needs_human_review": true,
+    "review_notes": [
+      "Offering 粒度按官网外国人招生单位：8 条；器乐内部乐器方向不拆成 offering。",
+      "韩语轨先进入 Global Core、第二年进入音乐专业，写入 major_declaration_requirements，体现入学后专业选择结构。",
+      "音乐实技在官网被称为 Artwork/Practical Screening，均为视频/作品材料，不写成现场 audition；每条仍保留一条 audition-compatible 记录。",
+      "music_technology 与 jazz_performance 是本批新增词表值；music_technology 归 Music Production/Technology，jazz_performance 归 Jazz Studies。",
+      "底稿更新提示：用当前官网 2026 Fall 的 8 个音乐招生单位、TOPIK/线上韩语考试、KRW 5,968,000/学期及分轮时点替换底稿旧信息；2027 Spring 尚未检出。"
+    ]
+  },
+  "workflow_status": {
+    "extraction_status": "complete",
+    "review_status": "unreviewed",
+    "ready_for_directus_import": false
+  }
+}

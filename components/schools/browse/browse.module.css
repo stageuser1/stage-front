@@ -136,57 +136,65 @@
   margin: 0;
 }
 
-/**
- * 横向滚动容器的外壳 —— 只为右缘渐隐遮罩存在(裁决 2026-08-06)。
- *
- * 规格要求「横向可滚动、滚动条隐藏但可滑动」。**滚动能力一直是好的**:实测
- * 1200px 下 tab 行 `maxScrollLeft = 4275`、375px 下 5069,键盘聚焦最后一个
- * tab 会自动滚入视野,`touch-action` 是 `auto`,祖先里没有任何 `overflow`
- * 约束。缺的是线索 —— 滚动条一隐藏,「右边还有 14 所学校」就没有任何可见
- * 提示,用户不知道可以滑。
- *
- * 40px 渐隐带补上这个线索,滚到底时消失(`data-overflow` 由组件实测得出)。
- * 不做箭头按钮:那会增加一次点击。
- *
- * `pointer-events: none` 是关键 —— 遮罩压在内容上,不能吃掉最右侧那个 tab
- * 的点击。
- */
-.scrollerWrap {
+/** shadcn Carousel 的布局覆盖：只调整原有 pill/card 的间距与视觉样式。 */
+.carousel {
   position: relative;
+  margin-top: 28px;
 }
 
-.scrollerWrap::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: 40px;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 120ms linear;
-  background: linear-gradient(to right, transparent, var(--t7-page));
-}
-
-.scrollerWrap[data-overflow="true"]::after {
-  opacity: 1;
+.chipCarousel {
+  margin-top: 18px;
 }
 
 /* 2. 学校 tab 行 */
-.tabRow {
+.carouselContent {
   display: flex;
   gap: 12px;
-  margin-top: 28px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  /* 键盘 tab 到被裁切的项时浏览器会把它滚入视野 —— 留出 40px,免得它正好
-     停在渐隐带底下看不清。 */
+  margin-left: 0;
   scroll-padding-inline: 40px;
 }
 
-.tabRow::-webkit-scrollbar {
-  display: none;
+.carouselItem {
+  flex: 0 0 auto;
+  min-width: 0;
+  padding-left: 0;
+}
+
+.carouselPrevious,
+.carouselNext {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+  border: 1px solid var(--t7-border);
+  border-radius: 999px;
+  background: var(--t7-card);
+  color: var(--t7-ink-2);
+  cursor: pointer;
+}
+
+.carouselPrevious {
+  left: -16px;
+}
+
+.carouselNext {
+  right: -16px;
+}
+
+.carouselPrevious:disabled,
+.carouselNext:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
+.carouselPrevious:focus-visible,
+.carouselNext:focus-visible,
+.tab:focus-visible,
+.chip:focus-visible {
+  outline: 2px solid var(--t7-brand);
+  outline-offset: 2px;
 }
 
 .tab {
@@ -210,20 +218,6 @@
 }
 
 /* 3. 专业小卡条 */
-.chipRow {
-  display: flex;
-  gap: 12px;
-  margin-top: 18px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  scroll-padding-inline: 40px;
-}
-
-.chipRow::-webkit-scrollbar {
-  display: none;
-}
-
 .chip {
   flex-shrink: 0;
   text-align: left;
@@ -601,6 +595,11 @@
 
   .card {
     padding: 20px;
+  }
+
+  .carouselPrevious,
+  .carouselNext {
+    display: none;
   }
 
   /* 三数字块从三列改为纵向堆叠 */

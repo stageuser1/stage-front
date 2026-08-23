@@ -316,10 +316,13 @@ describe("t7:tokens — browse.module.css 逐值核对", () => {
     assert.ok(css.includes("@media (max-width: 767px)"));
   });
 
-  test("tab 行与小卡条隐藏滚动条但仍可横向滚动", () => {
-    assert.ok(css.includes("overflow-x: auto"));
-    assert.ok(css.includes("scrollbar-width: none"));
-    assert.ok(css.includes("::-webkit-scrollbar"));
+  test("Carousel 行由标准组合与桌面导航控件承载", () => {
+    assert.ok(css.includes(".carouselContent"));
+    assert.ok(css.includes(".carouselItem"));
+    assert.ok(css.includes(".carouselPrevious"));
+    assert.ok(css.includes(".carouselNext"));
+    assert.ok(!css.includes("overflow-x: auto"));
+    assert.ok(!css.includes("scrollbar-width: none"));
   });
 
   test("字重只有 500 与 700 两个非默认档", () => {

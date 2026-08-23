@@ -1,0 +1,973 @@
+{
+  "schema_version": "stage_music_admissions_v3",
+  "status": "draft",
+  "last_checked": "2026-08-14",
+  "schools": [
+    {
+      "school_ref": "ewha",
+      "school_name": "Ewha Womans University",
+      "school_name_zh": "梨花女子大学",
+      "city": "Seoul",
+      "country": "South Korea",
+      "region": null,
+      "state_province": null,
+      "country_code": "KR",
+      "languages_of_instruction": [
+        "Korean"
+      ],
+      "school_type": "University Music School",
+      "official_website": "https://www.ewha.ac.kr/ewhaen/",
+      "logo": null,
+      "card_image": null,
+      "intro_zh": "梨花女子大学 College of Music 的外国人本科新生通道。",
+      "ranking_source": null,
+      "ranking_position": null,
+      "notes": "本包只收 College of Music 的五个本科音乐招生单位；Dance、Musicology 研究生及其他学院排除。Ewha 外国人新生通道为女性申请者。"
+    }
+  ],
+  "fields": [
+    {
+      "field_ref": "performance",
+      "field_name": "Performance",
+      "field_name_zh": "表演",
+      "field_category": "Music Performance",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "Ewha College of Music 的器乐、声乐与韩国音乐招生单位均按表演核心归类。"
+    },
+    {
+      "field_ref": "composition",
+      "field_name": "Composition",
+      "field_name_zh": "作曲",
+      "field_category": "Composition/Theory",
+      "parent_field": null,
+      "field_group": "Professional Music",
+      "aliases": null,
+      "description": null,
+      "display_order": null,
+      "_note": "Ewha Composition 按创作核心归类。"
+    }
+  ],
+  "degree_levels": [
+    {
+      "degree_level_ref": "bm",
+      "degree_level_name": "Bachelor of Music",
+      "degree_level_name_zh": "音乐学士",
+      "abbreviation": "BM",
+      "degree_category": "Undergraduate",
+      "display_order": null,
+      "description": null,
+      "_note": "当前外国人本科简章未在每个招生单位旁重述完整英文 award title；BM 仅用于项目的本科音乐学位层级，不外推研究生。"
+    }
+  ],
+  "program_offerings": [
+    {
+      "program_offering_ref": "ewha_keyboard_instruments_bm",
+      "school_ref": "ewha",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Keyboard Instruments",
+      "official_program_name": "Keyboard Instruments",
+      "program_name_zh": "键盘乐器",
+      "department": "College of Music / Keyboard Instruments",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.ewha.ac.kr/ewhaen/academics/music.do",
+      "application_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "audition_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "international_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "card_summary_zh": "键盘乐器：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 6270000,
+      "tuition_amount_max": 6430000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 新生外国人简章在 College of Music 下明确列出该招生单位；Dance 排除。\n学费为官网 2026 学年 College of Music 本科每学期约 KRW 6,270,000（1年级）至 KRW 6,430,000（2年级起），官网未区分本地/非本地生。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    },
+    {
+      "program_offering_ref": "ewha_orchestral_instruments_bm",
+      "school_ref": "ewha",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Orchestral Instruments",
+      "official_program_name": "Orchestral Instruments",
+      "program_name_zh": "管弦乐器",
+      "department": "College of Music / Orchestral Instruments",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.ewha.ac.kr/ewhaen/academics/music.do",
+      "application_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "audition_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "international_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "card_summary_zh": "管弦乐器：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 6270000,
+      "tuition_amount_max": 6430000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 新生外国人简章在 College of Music 下明确列出该招生单位；Dance 排除。\n学费为官网 2026 学年 College of Music 本科每学期约 KRW 6,270,000（1年级）至 KRW 6,430,000（2年级起），官网未区分本地/非本地生。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    },
+    {
+      "program_offering_ref": "ewha_voice_bm",
+      "school_ref": "ewha",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Voice",
+      "official_program_name": "Voice",
+      "program_name_zh": "声乐",
+      "department": "College of Music / Voice",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.ewha.ac.kr/ewhaen/academics/music.do",
+      "application_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "audition_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "international_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "card_summary_zh": "声乐：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 6270000,
+      "tuition_amount_max": 6430000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 新生外国人简章在 College of Music 下明确列出该招生单位；Dance 排除。\n学费为官网 2026 学年 College of Music 本科每学期约 KRW 6,270,000（1年级）至 KRW 6,430,000（2年级起），官网未区分本地/非本地生。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    },
+    {
+      "program_offering_ref": "ewha_composition_bm",
+      "school_ref": "ewha",
+      "field_ref": "composition",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Composition",
+      "official_program_name": "Composition",
+      "program_name_zh": "作曲",
+      "department": "College of Music / Composition",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.ewha.ac.kr/ewhaen/academics/music.do",
+      "application_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "audition_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "international_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "card_summary_zh": "作曲：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 6270000,
+      "tuition_amount_max": 6430000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 新生外国人简章在 College of Music 下明确列出该招生单位；Dance 排除。\n学费为官网 2026 学年 College of Music 本科每学期约 KRW 6,270,000（1年级）至 KRW 6,430,000（2年级起），官网未区分本地/非本地生。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    },
+    {
+      "program_offering_ref": "ewha_korean_music_bm",
+      "school_ref": "ewha",
+      "field_ref": "performance",
+      "degree_level_ref": "bm",
+      "track_or_concentration": "Korean Music",
+      "official_program_name": "Korean Music",
+      "program_name_zh": "韩国音乐",
+      "department": "College of Music / Korean Music",
+      "duration_years": null,
+      "language_of_instruction": [
+        "Korean"
+      ],
+      "program_url": "https://www.ewha.ac.kr/ewhaen/academics/music.do",
+      "application_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "audition_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "international_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "card_summary_zh": "韩国音乐：外国人本科通道，具体材料与评估方式以当前官方简章为准。",
+      "degree_system": "本科音乐学位；当前外国人简章未在每个招生单位旁重述完整英文学位名称。",
+      "tuition_currency": "KRW",
+      "tuition_amount_min": 6270000,
+      "tuition_amount_max": 6430000,
+      "tuition_period": "per_semester",
+      "funding_policy": null,
+      "major_declaration_requirements": null,
+      "review_status": "Needs Review",
+      "last_checked": "2026-08-14",
+      "notes": "2026 Fall 新生外国人简章在 College of Music 下明确列出该招生单位；Dance 排除。\n学费为官网 2026 学年 College of Music 本科每学期约 KRW 6,270,000（1年级）至 KRW 6,430,000（2年级起），官网未区分本地/非本地生。\n2027 Spring 新生简章截至核查日未发布，当前记录保持 draft/Needs Review。"
+    }
+  ],
+  "application_requirements": [
+    {
+      "program_offering_ref": "ewha_keyboard_instruments_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-03",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Online application and PDF upload",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Artistic materials by post/in person",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Preliminary admission decisions",
+            "date": "2026-04-30",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Original documents",
+            "date_text": "2026-05-04–2026-05-15"
+          },
+          {
+            "label": "Final admission decisions",
+            "date": "2026-06-12",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Enrollment/tuition payment",
+            "date_text": "July 2026"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Fall 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "在线申请表及申请费",
+        "高中毕业/预毕业证明与完整高中成绩单",
+        "申请人及父母国籍/身份材料",
+        "申请人与父母关系证明；非韩文/英文材料须附认证翻译",
+        "中国学历材料按官网要求办理学信网/认证手续",
+        "College of Music 艺术能力材料及曲目清单"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOEFL iBT",
+        "IELTS",
+        "New TEPS"
+      ],
+      "toefl_minimum": 80,
+      "ielts_minimum": 6,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院新生不要求提交英语成绩；英语成绩可作为补充材料，官网将 TOEFL iBT 80 / IELTS 6.0 / New TEPS 326 列为可提交的英语证明。",
+      "english_requirement_status": "Optional",
+      "international_applicant_notes": "外国人本科新生；Ewha 外国人通道仅招女性，申请人及父母须符合官网国籍条件。",
+      "conditional_notes": "新生入学本身无语言门槛；入学后须先完成至少一年 HOKMA Global Scholars Program，达到 TOPIK 3 或等效后进入专业课程；毕业前须达到 TOPIK 4。英语成绩对非 International Studies 专业为可选。",
+      "conditional_notes_structured": {
+        "entry": {
+          "freshman": "No language proficiency requirement",
+          "english_evidence": "Optional",
+          "music_specific_minimum": null
+        },
+        "post_admission": {
+          "major_entry": "完成 HOKMA Global Scholars Program 一年后进入专业；TOPIK 3 或等效成绩影响专业课程进入",
+          "graduation": "TOPIK 4 or above before graduation"
+        }
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：ewha外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "ewha_orchestral_instruments_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-03",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Online application and PDF upload",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Artistic materials by post/in person",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Preliminary admission decisions",
+            "date": "2026-04-30",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Original documents",
+            "date_text": "2026-05-04–2026-05-15"
+          },
+          {
+            "label": "Final admission decisions",
+            "date": "2026-06-12",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Enrollment/tuition payment",
+            "date_text": "July 2026"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Fall 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "在线申请表及申请费",
+        "高中毕业/预毕业证明与完整高中成绩单",
+        "申请人及父母国籍/身份材料",
+        "申请人与父母关系证明；非韩文/英文材料须附认证翻译",
+        "中国学历材料按官网要求办理学信网/认证手续",
+        "College of Music 艺术能力材料及曲目清单"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOEFL iBT",
+        "IELTS",
+        "New TEPS"
+      ],
+      "toefl_minimum": 80,
+      "ielts_minimum": 6,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院新生不要求提交英语成绩；英语成绩可作为补充材料，官网将 TOEFL iBT 80 / IELTS 6.0 / New TEPS 326 列为可提交的英语证明。",
+      "english_requirement_status": "Optional",
+      "international_applicant_notes": "外国人本科新生；Ewha 外国人通道仅招女性，申请人及父母须符合官网国籍条件。",
+      "conditional_notes": "新生入学本身无语言门槛；入学后须先完成至少一年 HOKMA Global Scholars Program，达到 TOPIK 3 或等效后进入专业课程；毕业前须达到 TOPIK 4。英语成绩对非 International Studies 专业为可选。",
+      "conditional_notes_structured": {
+        "entry": {
+          "freshman": "No language proficiency requirement",
+          "english_evidence": "Optional",
+          "music_specific_minimum": null
+        },
+        "post_admission": {
+          "major_entry": "完成 HOKMA Global Scholars Program 一年后进入专业；TOPIK 3 或等效成绩影响专业课程进入",
+          "graduation": "TOPIK 4 or above before graduation"
+        }
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：ewha外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "ewha_voice_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-03",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Online application and PDF upload",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Artistic materials by post/in person",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Preliminary admission decisions",
+            "date": "2026-04-30",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Original documents",
+            "date_text": "2026-05-04–2026-05-15"
+          },
+          {
+            "label": "Final admission decisions",
+            "date": "2026-06-12",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Enrollment/tuition payment",
+            "date_text": "July 2026"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Fall 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "在线申请表及申请费",
+        "高中毕业/预毕业证明与完整高中成绩单",
+        "申请人及父母国籍/身份材料",
+        "申请人与父母关系证明；非韩文/英文材料须附认证翻译",
+        "中国学历材料按官网要求办理学信网/认证手续",
+        "College of Music 艺术能力材料及曲目清单"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOEFL iBT",
+        "IELTS",
+        "New TEPS"
+      ],
+      "toefl_minimum": 80,
+      "ielts_minimum": 6,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院新生不要求提交英语成绩；英语成绩可作为补充材料，官网将 TOEFL iBT 80 / IELTS 6.0 / New TEPS 326 列为可提交的英语证明。",
+      "english_requirement_status": "Optional",
+      "international_applicant_notes": "外国人本科新生；Ewha 外国人通道仅招女性，申请人及父母须符合官网国籍条件。",
+      "conditional_notes": "新生入学本身无语言门槛；入学后须先完成至少一年 HOKMA Global Scholars Program，达到 TOPIK 3 或等效后进入专业课程；毕业前须达到 TOPIK 4。英语成绩对非 International Studies 专业为可选。",
+      "conditional_notes_structured": {
+        "entry": {
+          "freshman": "No language proficiency requirement",
+          "english_evidence": "Optional",
+          "music_specific_minimum": null
+        },
+        "post_admission": {
+          "major_entry": "完成 HOKMA Global Scholars Program 一年后进入专业；TOPIK 3 或等效成绩影响专业课程进入",
+          "graduation": "TOPIK 4 or above before graduation"
+        }
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：ewha外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "ewha_composition_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-03",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Online application and PDF upload",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Artistic materials by post/in person",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Preliminary admission decisions",
+            "date": "2026-04-30",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Original documents",
+            "date_text": "2026-05-04–2026-05-15"
+          },
+          {
+            "label": "Final admission decisions",
+            "date": "2026-06-12",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Enrollment/tuition payment",
+            "date_text": "July 2026"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Fall 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "在线申请表及申请费",
+        "高中毕业/预毕业证明与完整高中成绩单",
+        "申请人及父母国籍/身份材料",
+        "申请人与父母关系证明；非韩文/英文材料须附认证翻译",
+        "中国学历材料按官网要求办理学信网/认证手续",
+        "College of Music 艺术能力材料及曲目清单"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOEFL iBT",
+        "IELTS",
+        "New TEPS"
+      ],
+      "toefl_minimum": 80,
+      "ielts_minimum": 6,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院新生不要求提交英语成绩；英语成绩可作为补充材料，官网将 TOEFL iBT 80 / IELTS 6.0 / New TEPS 326 列为可提交的英语证明。",
+      "english_requirement_status": "Optional",
+      "international_applicant_notes": "外国人本科新生；Ewha 外国人通道仅招女性，申请人及父母须符合官网国籍条件。",
+      "conditional_notes": "新生入学本身无语言门槛；入学后须先完成至少一年 HOKMA Global Scholars Program，达到 TOPIK 3 或等效后进入专业课程；毕业前须达到 TOPIK 4。英语成绩对非 International Studies 专业为可选。",
+      "conditional_notes_structured": {
+        "entry": {
+          "freshman": "No language proficiency requirement",
+          "english_evidence": "Optional",
+          "music_specific_minimum": null
+        },
+        "post_admission": {
+          "major_entry": "完成 HOKMA Global Scholars Program 一年后进入专业；TOPIK 3 或等效成绩影响专业课程进入",
+          "graduation": "TOPIK 4 or above before graduation"
+        }
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：ewha外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    },
+    {
+      "program_offering_ref": "ewha_korean_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "application_deadline": "2026-04-03",
+      "timeline_structured": {
+        "milestones": [
+          {
+            "label": "Online application and PDF upload",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Artistic materials by post/in person",
+            "date_text": "2026-03-04 13:00–2026-04-03 17:00 KST"
+          },
+          {
+            "label": "Preliminary admission decisions",
+            "date": "2026-04-30",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Original documents",
+            "date_text": "2026-05-04–2026-05-15"
+          },
+          {
+            "label": "Final admission decisions",
+            "date": "2026-06-12",
+            "qualifier": "17:00 KST"
+          },
+          {
+            "label": "Enrollment/tuition payment",
+            "date_text": "July 2026"
+          }
+        ],
+        "date_year_note": "截至 2026-08-14 未检出 2027 Spring 新生外国人简章；上列为最近完整的 2026 Fall 简章。"
+      },
+      "deadline_notes": "本记录只保留一条申请记录；当前日期已超过所引用的最近完整官方简章周期，因此 is_current=false，新周期简章发布后需更新。",
+      "application_fee": 150000,
+      "application_fee_currency": "KRW",
+      "required_materials": [
+        "在线申请表及申请费",
+        "高中毕业/预毕业证明与完整高中成绩单",
+        "申请人及父母国籍/身份材料",
+        "申请人与父母关系证明；非韩文/英文材料须附认证翻译",
+        "中国学历材料按官网要求办理学信网/认证手续",
+        "College of Music 艺术能力材料及曲目清单"
+      ],
+      "transcript_requirements": "按外国人本科新生路径提交高中毕业/预毕业证明和完整成绩单；中国学历材料遵循该校当前简章的认证要求。",
+      "recommendation_letters": null,
+      "resume_required": "Unknown",
+      "essay_required": "Unknown",
+      "portfolio_required": "Required",
+      "english_language_tests": [
+        "TOEFL iBT",
+        "IELTS",
+        "New TEPS"
+      ],
+      "toefl_minimum": 80,
+      "ielts_minimum": 6,
+      "duolingo_minimum": null,
+      "english_waiver_policy": "音乐学院新生不要求提交英语成绩；英语成绩可作为补充材料，官网将 TOEFL iBT 80 / IELTS 6.0 / New TEPS 326 列为可提交的英语证明。",
+      "english_requirement_status": "Optional",
+      "international_applicant_notes": "外国人本科新生；Ewha 外国人通道仅招女性，申请人及父母须符合官网国籍条件。",
+      "conditional_notes": "新生入学本身无语言门槛；入学后须先完成至少一年 HOKMA Global Scholars Program，达到 TOPIK 3 或等效后进入专业课程；毕业前须达到 TOPIK 4。英语成绩对非 International Studies 专业为可选。",
+      "conditional_notes_structured": {
+        "entry": {
+          "freshman": "No language proficiency requirement",
+          "english_evidence": "Optional",
+          "music_specific_minimum": null
+        },
+        "post_admission": {
+          "major_entry": "完成 HOKMA Global Scholars Program 一年后进入专业；TOPIK 3 或等效成绩影响专业课程进入",
+          "graduation": "TOPIK 4 or above before graduation"
+        }
+      },
+      "estimated_living_cost": null,
+      "estimated_living_cost_currency": null,
+      "review_status": "Needs Review",
+      "notes": "官网来源：ewha外国人本科招生简章；未将研究生、插班生或国内通道并入本记录。"
+    }
+  ],
+  "audition_requirements": [
+    {
+      "program_offering_ref": "ewha_keyboard_instruments_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "30 分钟、申请人自选曲目演奏视频。",
+      "repertoire_structured": {
+        "Keyboard_Instruments": [
+          "30-minute performance video",
+          "Pieces of applicant's choice",
+          "DVD or USB"
+        ]
+      },
+      "video_requirements": "Submit the required performance video on DVD or USB.",
+      "file_format_requirements": "DVD or USB; Composition may additionally submit audio/DVD",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "The official guide requires artistic materials but does not call this a live audition; audition_required is therefore No for the record-only units.",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Required artistic-material submission; recorded review"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "ewha_orchestral_instruments_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "30 分钟、申请人自选曲目演奏视频。",
+      "repertoire_structured": {
+        "Orchestral_Instruments": [
+          "30-minute performance video",
+          "Pieces of applicant's choice",
+          "DVD or USB"
+        ]
+      },
+      "video_requirements": "Submit the required performance video on DVD or USB.",
+      "file_format_requirements": "DVD or USB; Composition may additionally submit audio/DVD",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "The official guide requires artistic materials but does not call this a live audition; audition_required is therefore No for the record-only units.",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Required artistic-material submission; recorded review"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "ewha_voice_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "Yes",
+      "audition_format": "Multiple Rounds",
+      "repertoire_summary": "本科第一轮 20 分钟声乐视频，过审后 Zoom 面试与实技。",
+      "repertoire_structured": {
+        "Voice": [
+          "First-round 20-minute video of art songs or operatic arias",
+          "One continuous take within the past six months",
+          "Korean self-introduction with name and recording date",
+          "PDF repertoire list with timestamps",
+          "Second round: Korean-language interview and one free-choice piece with pianist"
+        ]
+      },
+      "video_requirements": "Full-HD mobile recording; MP4 required, MOV not accepted; one continuous take; PDF repertoire timestamps.",
+      "file_format_requirements": "MP4; MOV not accepted",
+      "accompaniment_requirements": "Second-round Zoom practical exam requires a piano and pianist; one free-choice piece with pianist accompaniment.",
+      "interview_or_callback_requirements": "Only applicants passing first screening receive the Zoom schedule; interview assesses Korean proficiency.",
+      "special_notes": "Voice is the only undergraduate College of Music unit in this guide with an explicitly described second-round Zoom interview/practical exam.",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "First-round recorded screening + second-round Zoom interview/practical exam"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "ewha_composition_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "三部曲式钢琴曲谱 + 至少两件乐器的室内乐曲谱；音频/DVD 可选。",
+      "repertoire_structured": {
+        "Composition": [
+          "Piano score in three-part form",
+          "Chamber-music score containing two or more instruments",
+          "Additional audio recording or DVD permitted"
+        ]
+      },
+      "video_requirements": "Submit the required performance video on DVD or USB.",
+      "file_format_requirements": "DVD or USB; Composition may additionally submit audio/DVD",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "The official guide requires artistic materials but does not call this a live audition; audition_required is therefore No for the record-only units.",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Required score submission; optional audio/DVD"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    },
+    {
+      "program_offering_ref": "ewha_korean_music_bm",
+      "admission_cycle": "2026 Fall",
+      "is_current": false,
+      "prescreening_required": "Yes",
+      "prescreening_deadline": null,
+      "audition_required": "No",
+      "audition_format": "Recorded Only",
+      "repertoire_summary": "20 分钟、申请人自选曲目演奏视频。",
+      "repertoire_structured": {
+        "Korean_Music": [
+          "20-minute performance video",
+          "Pieces of applicant's choice",
+          "DVD or USB"
+        ]
+      },
+      "video_requirements": "Submit the required performance video on DVD or USB.",
+      "file_format_requirements": "DVD or USB; Composition may additionally submit audio/DVD",
+      "accompaniment_requirements": null,
+      "interview_or_callback_requirements": null,
+      "special_notes": "The official guide requires artistic materials but does not call this a live audition; audition_required is therefore No for the record-only units.",
+      "conditional_notes": "audition_required 按官网实际评估方式填写；录制视频/作品集审查不自动改写为现场 audition。",
+      "conditional_notes_structured": {
+        "official_evaluation": "Required artistic-material submission; recorded review"
+      },
+      "review_status": "Needs Review",
+      "notes": "曲目/材料按官方招生单位逐方向记录；官网未列的方向未新增键。"
+    }
+  ],
+  "source_records": [
+    {
+      "school_ref": "ewha",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "source_title": "Ewha Fall 2026 international undergraduate admissions guide",
+      "source_type": "Application Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "College of Music freshman admission units are Keyboard Instruments, Orchestral Instruments, Voice, Composition and Korean Music; Dance is listed separately and excluded.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "ewha",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "source_title": "Ewha 2026 admissions timeline and fee",
+      "source_type": "Deadline/Fee Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Online application and artistic-material submission run 2026-03-04 to 2026-04-03; application fee is KRW 150,000.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "ewha",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "source_title": "Ewha undergraduate language requirements",
+      "source_type": "English Language Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Freshman applicants have no language proficiency requirement at entry; English evidence is optional outside International Studies; TOPIK 3 is needed for major entry and TOPIK 4 before graduation.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "ewha",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "source_title": "Ewha College of Music artistic materials",
+      "source_type": "Audition Requirements Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "Keyboard and Orchestral require 30-minute videos; Voice has 20-minute first-round video plus second-round Zoom; Composition requires two score types; Korean Music requires a 20-minute video.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "ewha",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf",
+      "source_title": "Ewha 2026 undergraduate tuition",
+      "source_type": "Deadline/Fee Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "College of Music, Art & Design and Science & Industry undergraduate tuition is approximately KRW 6,270,000 for first year and KRW 6,430,000 from second year per semester.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    },
+    {
+      "school_ref": "ewha",
+      "program_offering_ref": null,
+      "admission_cycle": null,
+      "source_url": "https://www.ewha.ac.kr/ewhaen/academics/music.do",
+      "source_title": "Ewha College of Music",
+      "source_type": "Official Program Page",
+      "retrieved_date": "2026-08-14",
+      "raw_markdown": null,
+      "source_quote": "The official college page presents keyboard, orchestral, voice, composition and Korean music among the College of Music structure.",
+      "related_field": null,
+      "confidence_level": "High",
+      "review_status": "Extracted"
+    }
+  ],
+  "publishing": {
+    "programs": [
+      {
+        "program_offering_ref": "ewha_keyboard_instruments_bm",
+        "slug": "ewha_keyboard_instruments",
+        "answer_sentence_zh": "键盘乐器：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Ewha Womans University 键盘乐器",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "ewha_orchestral_instruments_bm",
+        "slug": "ewha_orchestral_instruments",
+        "answer_sentence_zh": "管弦乐器：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Ewha Womans University 管弦乐器",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "ewha_voice_bm",
+        "slug": "ewha_voice",
+        "answer_sentence_zh": "声乐：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Ewha Womans University 声乐",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "ewha_composition_bm",
+        "slug": "ewha_composition",
+        "answer_sentence_zh": "作曲：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "composition"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Ewha Womans University 作曲",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      },
+      {
+        "program_offering_ref": "ewha_korean_music_bm",
+        "slug": "ewha_korean_music",
+        "answer_sentence_zh": "韩国音乐：外国人本科通道；具体申请材料、语言与实技要求以官方简章为准。",
+        "field_tiers": {
+          "primary": "performance"
+        },
+        "cost_estimate_rmb": null,
+        "badges": [
+          {
+            "label": "Ewha Womans University 韩国音乐",
+            "type": "info",
+            "priority": 1
+          }
+        ],
+        "freshness_flag": {
+          "status": "outdated_season",
+          "last_verified": "2026-08-14",
+          "days_since_update": 0
+        }
+      }
+    ]
+  },
+  "data_quality": {
+    "overall_confidence": "High",
+    "missing_critical_fields": [
+      "2026-08-14 未检出下一轮 2027 Spring 新生外国人简章；当前申请记录沿用最近完整官方周期并标记 is_current=false。"
+    ],
+    "needs_human_review": true,
+    "review_notes": [
+      "分类：五个 College of Music 招生单位按核心手艺分为 performance 或 composition；没有复用 professional_music。",
+      "Ewha 新生入学无语言门槛，但入学后 Global Scholars/专业进入及毕业 TOPIK 要求分开记录；英语成绩核实为非 International Studies 新生可选。",
+      "Voice 的二轮 Zoom 实技单独记录；其余四个单位只记录官网明确的录制/乐谱材料，不写成现场 audition。",
+      "2026 学年学费为音乐学院本科约 KRW 6,270,000–6,430,000/学期；2027 Spring 简章未检出。",
+      "底稿更新提示：若底稿使用旧周期日期、语言门槛或费用，应改用本次 2026 Fall 官网口径；新增 HOKMA/专业进入与毕业 TOPIK 语义。"
+    ]
+  },
+  "workflow_status": {
+    "extraction_status": "complete",
+    "review_status": "unreviewed",
+    "ready_for_directus_import": false
+  }
+}
